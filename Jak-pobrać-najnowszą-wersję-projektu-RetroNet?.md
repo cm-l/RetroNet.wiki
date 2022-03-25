@@ -2,7 +2,7 @@
 RetroNet jest składowany na chmurze za pośrednictwem narzędzia kontroli wersji o nazwie Unity Collaborate. Żeby móc pobrać projekt trzeba:
 1. Pobrać UnityHub, wersja nie powinna mieć znaczenia ([link tutaj](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)).
 2. Pobrać Unity w wersji 2020.3.23f1. Bardzo ważne jest, żeby wersja się dokładnie zgadzała.
-- Jeśli poprawnie zainstalowano Unity Hub, to można skopiować ten link i wkleić go do przeglądarki, co pobierze unity za pośrednictwem Huba: _unityhub://2020.3.23f1/c5d91304a876_
+- Jeśli poprawnie zainstalowano UnityHub, to można skopiować ten link i wkleić go do przeglądarki, co pobierze unity za pośrednictwem Huba: _unityhub://2020.3.23f1/c5d91304a876_
 - Można [wejść na tę stronę](https://unity3d.com/get-unity/download/archive), wybrać zakładkę Unity 2020.x, przescrollować w dół i kliknąć na zielony guzik, żeby pobrać przez Hub albo pobrać .exe ręcznie.
 ![image](https://user-images.githubusercontent.com/47242341/160207214-cc2c070c-d5ec-4683-b7dc-dd8b3fa0948a.png)
 
