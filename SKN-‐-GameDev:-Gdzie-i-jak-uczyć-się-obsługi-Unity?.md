@@ -7,7 +7,7 @@ Najważniejszym źródłem, które zawsze widnieje gdzieś na pasku otwartych za
 Nauka z tutorialów w formie filmów jest wygodna i świetna do poznania podstaw, ale nie zawsze skuteczna dla bardziej złożonych rzeczy albo implementowania czegoś do istniejącego projektu - warto próbować od początku oswajać się z dokumentacją.
 
 ## Brackeyes
-[Link do kanału](https://www.youtube.com/c/Brackeys) - klasyk, ale niestety już nie publikuje nowych filmów.
+[Link do kanału](https://www.youtube.com/c/Brackeys) - klasyk, ale niestety już nie publikuje nowych filmów (o Unity).
 
 [Playlista "How to Make a Video Game in Unity"](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR53Jce9hP7G5xC4O9AgnOuL) - bardzo dobra seria poradników. Jest już dość stara, ale omawia zagadnienia na tyle podstawowe, że wszystko co ważne nadal jest aktualne.
 
@@ -30,7 +30,8 @@ Nauka z tutorialów w formie filmów jest wygodna i świetna do poznania podstaw
 ## Game Maker's Toolkit
 [Link do kanału](https://www.youtube.com/c/MarkBrownGMT) - omawia game dev i game design ogólnie, nie tylko w Unity
 
-[Film "How I learned Unity without following tutorials"](https://www.youtube.com/watch?v=vFjXKOXdgGo) - film na liście vide-poradników, o tym, jak uczyć się Unity bez używania video-poradników. :) Zależne od preferencji, ale to też świetny sposób na naukę, zwłaszcza to o realizowaniu "zapożyczonych" pomysłów. To czysto subiektywna opinia, ale przedstawiona na filmiku metodologia nauki była dla mnie najbardziej skuteczna ze wszystkich: wybrać sobie prosty projekt, który mamy ochotę zrekreować (np. prosta gra mobilna albo jakaś flashówka z dzieciństwa), spróbować swoich sił i w razie napotkania przeszkody szukać poradników w sieci (albo w dokumentacji) dotyczących tej konkretnej rzeczy (co z początku zdarzało się bardzo często).
+[Film "How I learned Unity without following tutorials"](https://www.youtube.com/watch?v=vFjXKOXdgGo) - film na liście video-poradników, o tym, jak uczyć się Unity bez używania video-poradników. :)
+Zależne od preferencji, ale to też świetny sposób na naukę, zwłaszcza to o realizowaniu "zapożyczonych" pomysłów. To czysto subiektywna opinia, ale przedstawiona na filmiku metodologia nauki była dla mnie najbardziej skuteczna ze wszystkich: wybrać sobie prosty projekt, który mamy ochotę zrekreować (np. prosta gra mobilna albo jakaś flashówka z dzieciństwa), spróbować swoich sił i w razie napotkania przeszkody szukać poradników w sieci (albo w dokumentacji) dotyczących tej konkretnej rzeczy (co z początku zdarzało się bardzo często).
 
 ## Unity Learn
 [Link do zasobów](https://learn.unity.com/)
